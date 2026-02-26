@@ -1,6 +1,6 @@
 async function getWeather() {
     const city = document.getElementById("cityInput").value;
-    const apiKey = "7f09c983065aba84659b3259c42214b5";
+    const apiKey = "api key";
 
     if (city === "") {
         alert("Please enter a city name");
